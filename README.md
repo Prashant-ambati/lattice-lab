@@ -1,5 +1,7 @@
 # Lattice Lab
 
+**[Open the study](https://prashant-ambati.github.io/lattice-lab/)** · Set the sliders and replay size, then choose **Copy scenario link** to reproduce that configuration in another browser.
+
 [Explore the C++ replay](https://prashant-ambati.github.io/lattice-lab/#replay) · [Native code and benchmark](native/)
 
 **What does a put hedge cost to enter?** At 250 ms delay, mean cost rises from 0.130 to 1.801 basis points as underlying exposure increases from $10,000 to $1 million. Each scenario contains 3,539 complete simulated fills. Historical Deribit depth, one hour, January 1, 2024.
