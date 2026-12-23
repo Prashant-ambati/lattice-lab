@@ -1,6 +1,6 @@
 # Lattice Lab
 
-**[Open application](https://prashant-ambati.github.io/lattice-lab/)** · [Research and validation](https://prashant-ambati.github.io/lattice-lab/research.html) · [Native benchmark](native/)
+[Standalone showcase](https://prashant-ambati.github.io/lattice-lab/showcase/) · **[Open application](https://prashant-ambati.github.io/lattice-lab/)** · [Research and validation](https://prashant-ambati.github.io/lattice-lab/research.html) · [Native benchmark](native/)
 
 Build up to ten European call and put legs and inspect the net expiry payoff, time and volatility scenario, current fair value and delta.
 
