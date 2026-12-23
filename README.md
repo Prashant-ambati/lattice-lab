@@ -1,6 +1,26 @@
 # Lattice Lab
 
-**[Open the study](https://prashant-ambati.github.io/lattice-lab/)** · Set the sliders and replay size, then choose **Copy scenario link** to reproduce that configuration in another browser.
+**[Open application](https://prashant-ambati.github.io/lattice-lab/)** · [Research and validation](https://prashant-ambati.github.io/lattice-lab/research.html) · [Native benchmark](native/)
+
+Build up to ten European call and put legs and inspect the net expiry payoff, time and volatility scenario, current fair value and delta.
+
+[![Workspace preview](workspace.png)](https://prashant-ambati.github.io/lattice-lab/)
+
+## Workflow
+
+Start with the bull spread. The long 95 call costs $9 per unit, the short 110 call receives $3. With a 100-unit multiplier the expiry break-even is $101, the most you can lose is $600 and the maximum gain is $900. Change the strike or add a leg, then run again.
+
+All legs share a maturity. Prices use Black–Scholes with put-call parity, flat volatility, continuous rates and zero dividends. Delta uses a centered spot bump of 0.1%. Expiry extrema use zero, strike knots and the final slope, even when a strike falls outside the plotted window. No volatility surface, financing, transaction costs or margin. The separate research view compares American and European puts.
+
+Run the analysis after editing inputs. **Save run** stores a copy in local browser storage. **Library** lets you restore, compare or remove saved runs. Export the chart and result table as CSV or print the report. **Export project** includes parameters and any imported prices in a JSON file. Use **Open file** on another device to reproduce the inputs. Keep files containing private data confidential. Clearing browser storage removes saved runs. There is no account sync, price feed or brokerage connection.
+
+## Run locally
+
+Serve the repository root with `python3 -m http.server 8000` and open http://localhost:8000. Run `node --test` with Node 20+. The app uses local modules and bundled fonts. No server-side processing or API keys. Educational analysis only.
+
+## Research archive
+
+The research view uses separate settings. Open it to change the original study inputs, copy a scenario link or inspect the C++ replay.
 
 [Explore the C++ replay](https://prashant-ambati.github.io/lattice-lab/#replay) · [Native code and benchmark](native/)
 
@@ -8,7 +28,7 @@
 
 What is the right to exercise a put early worth?
 
-[Open interactive demo](https://prashant-ambati.github.io/lattice-lab/)
+[Open research view](https://prashant-ambati.github.io/lattice-lab/research.html)
 
 Compare both tree prices at 420 steps. The premium uses the same grid for both contracts. Set rates to zero and watch it disappear. The European error measures the absolute gap to Black–Scholes.
 
